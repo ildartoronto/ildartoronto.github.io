@@ -63,16 +63,11 @@ a:hover {
     gap: 11px;
 }
 
-.mark {
+.brand-logo {
     width: 34px;
     height: 34px;
-    border-radius: 10px;
-    background: var(--green);
-    display: grid;
-    place-items: center;
-    color: white;
-    font-size: 20px;
-    font-weight: 700;
+    object-fit: contain;
+    flex-shrink: 0;
 }
 
 .nav {
@@ -437,7 +432,7 @@ h2 {
         gap: 10px;
     }
 
-    .mark {
+    .brand-logo {
         width: 29px;
         height: 29px;
     }
