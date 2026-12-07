@@ -293,6 +293,32 @@ h2 {
     color: #365e49;
 }
 
+#research {
+    margin-top: 70px;
+}
+
+#research .section-head {
+    flex-wrap: wrap;
+    row-gap: 4px;
+}
+
+.research-project {
+    display: block;
+}
+
+.research-project h3 {
+    margin-top: 0;
+}
+
+.research-project .description {
+    max-width: 65ch;
+}
+
+.research-status {
+    margin: 0;
+    color: var(--green);
+}
+
 .principles {
     padding: 70px 0 64px;
 }
@@ -366,6 +392,8 @@ h2 {
 
     .header {
         padding: 18px 0;
+        flex-wrap: wrap;
+        row-gap: 12px;
     }
 
     .brand {
@@ -374,6 +402,7 @@ h2 {
 
     .nav {
         gap: 16px;
+        flex-wrap: wrap;
         font-size: 13px;
     }
 
@@ -400,6 +429,10 @@ h2 {
 
     .app-icon {
         width: 170px;
+    }
+
+    #research {
+        margin-top: 45px;
     }
 
     .principles {
