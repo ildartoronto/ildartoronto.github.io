@@ -310,16 +310,16 @@ h2 {
     display: grid;
     justify-items: center;
     grid-template-rows: 1fr auto;
-    gap: 16px;
+    gap: 12px;
     margin: 0;
     min-width: 0;
-    padding: 24px 24px 22px;
+    padding: 12px 24px;
     background: #eae8e4;
 }
 
 .recallme-art img {
     align-self: center;
-    width: min(100%, 290px);
+    width: min(100%, 333.5px);
     height: auto;
 }
 
@@ -445,7 +445,7 @@ h2 {
     }
 
     .recallme-art img {
-        width: min(100%, 200px);
+        width: min(100%, 230px);
     }
 
     #research {
