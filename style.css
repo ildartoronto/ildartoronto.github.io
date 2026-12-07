@@ -302,21 +302,29 @@ h2 {
     row-gap: 4px;
 }
 
-.research-project {
-    display: block;
+#research .description:last-child {
+    margin-bottom: 0;
 }
 
-.research-project h3 {
-    margin-top: 0;
-}
-
-.research-project .description {
-    max-width: 65ch;
-}
-
-.research-status {
+.recallme-art {
+    display: grid;
+    justify-items: center;
+    grid-template-rows: 1fr auto;
+    gap: 16px;
     margin: 0;
-    color: var(--green);
+    min-width: 0;
+    padding: 24px 24px 22px;
+    background: #eae8e4;
+}
+
+.recallme-art img {
+    align-self: center;
+    width: min(100%, 290px);
+    height: auto;
+}
+
+.recallme-art figcaption {
+    position: static;
 }
 
 .principles {
@@ -429,6 +437,15 @@ h2 {
 
     .app-icon {
         width: 170px;
+    }
+
+    .recallme-art {
+        grid-row: 1;
+        min-height: 270px;
+    }
+
+    .recallme-art img {
+        width: min(100%, 200px);
     }
 
     #research {
